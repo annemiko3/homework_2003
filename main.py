@@ -1,0 +1,67 @@
+print("Our tasks:\n"
+      "1 - Robot\n"
+      "2 - Soda\n"
+      "3 - Math\n"
+      "4 - Car\n")
+
+chosen_task = input("Choose task number: ")
+
+if chosen_task == "1":
+
+    class Robot:
+        def __init__(self, x=0, y=0):
+            self.x = x
+            self.y = y
+            self.trajectory = [(self.x, self.y)]
+
+        def move_left(self):
+            self.x -= 1
+            self.trajectory.append((self.x, self.y))
+            print("Robot turned left")
+
+        def move_right(self):
+            self.x += 1
+            self.trajectory.append((self.x, self.y))
+            print("Robot turned right")
+
+        def move_up(self):
+            self.y += 1
+            self.trajectory.append((self.x, self.y))
+            print("Robot turned up")
+
+        def move_down(self):
+            self.y -= 1
+            self.trajectory.append((self.x, self.y))
+            print("Robot turned down")
+
+        def status(self):
+            print(f"Robot's current position: ({self.x}, {self.y})")
+
+        def show_trajectory(self):
+            print("Robot's full trajectory:")
+            for pos in self.trajectory:
+                print(pos)
+
+    robot = Robot()
+
+    while True:
+        command = input("\nEnter your command (left/right/up/down/status/trajectory/exit): ")
+
+        if command == "left":
+            robot.move_left()
+        elif command == "right":
+            robot.move_right()
+        elif command == "up":
+            robot.move_up()
+        elif command == "down":
+            robot.move_down()
+        elif command == "status":
+            robot.status()
+        elif command == "trajectory":
+            robot.show_trajectory()
+        elif command == "exit":
+            print("Exiting")
+            break
+        else:
+            print("Unknown command")
+
