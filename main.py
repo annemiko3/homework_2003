@@ -65,3 +65,21 @@ if chosen_task == "1":
         else:
             print("Unknown command")
 
+if chosen_task == "2":
+
+    class Soda:
+        def __init__(self, taste=None):
+            self.taste = taste
+
+        def __str__(self):
+            if self.taste:
+                return f"You have a {self.taste} flavoured soda"
+            else:
+                return "You have a classic soda"
+
+
+    first_soda = Soda("strawberry")
+    print(first_soda)
+
+    second_soda = Soda()
+    print(second_soda)
