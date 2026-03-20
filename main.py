@@ -83,3 +83,29 @@ if chosen_task == "2":
 
     second_soda = Soda()
     print(second_soda)
+
+if chosen_task == "3":
+
+    class Math:
+        def addition(self, a, b):
+            return a + b
+
+        def subtraction(self, a, b):
+            return a - b
+
+        def multiplication(self, a, b):
+            return a * b
+
+        def division(self, a, b):
+            return a / b
+
+    m = Math()
+
+    result = m.addition(10, 5)
+    print(result)
+    result = m.subtraction(12, 2)
+    print(result)
+    result = m.multiplication(3, 7)
+    print(result)
+    result = m.division(14, 2)
+    print(result)
