@@ -42,6 +42,7 @@ if chosen_task == "1":
             for pos in self.trajectory:
                 print(pos)
 
+
     robot = Robot()
 
     while True:
@@ -99,6 +100,7 @@ if chosen_task == "3":
         def division(self, a, b):
             return a / b
 
+
     m = Math()
 
     result = m.addition(10, 5)
@@ -109,3 +111,33 @@ if chosen_task == "3":
     print(result)
     result = m.division(14, 2)
     print(result)
+
+if chosen_task == "4":
+
+    class Car:
+        def __init__(self, color, car_type, year):
+            self.color = color
+            self.car_type = car_type
+            self.year = year
+
+        def car_start(self):
+            print("The car is started")
+
+        def car_stop(self):
+            print("The car is stopped")
+
+        def car_info(self):
+            return f"Color: {self.color}, Type: {self.car_type}, Year: {self.year}"
+
+
+    first_car = Car("black", "pickup truck", 2025)
+
+    first_car.car_start()
+    print(first_car.car_info())
+    first_car.car_stop()
+
+    second_car = Car("blue", "sedan", 2019)
+    second_car.car_start()
+    second_car.car_stop()
+    second_car.car_start()
+    print(second_car.car_info())
